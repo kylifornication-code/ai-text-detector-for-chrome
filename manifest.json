@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "AI Content Detector",
+  "version": "1.0",
+  "description": "Evaluate highlighted text for AI likelihood",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"]
+  }]
+}
