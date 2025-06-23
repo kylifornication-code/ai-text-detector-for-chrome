@@ -97,6 +97,11 @@ ai_text_detector_extension/
 - Make sure your API key has access to the required OpenAI models - 4o.
 - You can customize the query that gets sent to OpenAI through the main.py on line 25
 
+# Next Steps with this project
+
+- This type of local running prompt engineering can be great for hobbyists that are looking for something that doesn't go to a middle man.
+- I'd like to build this out further to have different functions or an even easier flow, for example: screen scraping so it can evaluate an entire page, or on screen alerts that show likelihood based on color (red = high, medium = orange, low = yellow)
+
 ## License
 
 MIT License
