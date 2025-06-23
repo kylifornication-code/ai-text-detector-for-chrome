@@ -22,7 +22,7 @@ ai_text_detector_extension/
 │   └── requirements.txt
 ├── background.js
 ├── manifest.json
-└── (other extension files)
+└── (other extension files - tbd)
 ```
 
 ## Setup
@@ -94,7 +94,8 @@ ai_text_detector_extension/
 
 - The backend must be running locally on `http://localhost:8000` for the extension to work.
 - The extension uses the OpenAI `gpt-4o` model for analysis.
-- Make sure your API key has access to the required OpenAI models.
+- Make sure your API key has access to the required OpenAI models - 4o.
+- You can customize the query that gets sent to OpenAI through the main.py on line 25
 
 ## License
 
