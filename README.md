@@ -176,8 +176,10 @@ else if (analyzerKey === "grammar") {
 # Rebuild Docker image
 docker build -t ai-text-detector-backend .
 
-# Restart container
+# Restart/Stop container
 docker stop <container_id>
+
+# Run Container for Use
 docker run -d -p 8000:8000 -e OPENAI_API_KEY=your_key ai-text-detector-backend
 
 # Reload Chrome extension
